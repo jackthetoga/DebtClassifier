@@ -1,0 +1,4 @@
+# Raw and processed data (too large for git)
+src/data/archive/
+src/data/processed/
+src/data/archive.zip
